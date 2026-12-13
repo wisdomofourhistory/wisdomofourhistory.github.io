@@ -3,18 +3,71 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Wisdom of Our History">
-  <title>Wisdom of Our History</title>
+  <meta name="description" content="Wisdom Of Our History: history told through the places, buildings and machines at its heart. Home of the Wisdom Of Our History Uploader, the channel's own tool for uploading its videos to YouTube.">
+  <title>Wisdom Of Our History</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header>
-    <h1>Wisdom of Our History</h1>
+    <div class="wrap">
+      <h1>Wisdom Of Our History</h1>
+      <p>History told through the places, buildings and machines at its heart.</p>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="#uploader">The uploader app</a>
+        <a href="privacy.html">Privacy policy</a>
+        <a href="terms.html">Terms of service</a>
+      </nav>
+    </div>
   </header>
+
   <main>
-    <p>Welcome to Wisdom of Our History.</p>
+    <section>
+      <h2>The channel</h2>
+      <p>Wisdom Of Our History is a YouTube channel of long-form history stories and their Shorts. Each story is told
+        through the place, building or machine at its heart, rebuilt in 3D, narrated, captioned word by word, and
+        backed by sources: every date, number and quotation in a video comes from a cited source.</p>
+      <p>
+        <a class="button" href="https://www.youtube.com/@wisdomofourhistory">Watch on YouTube</a>
+        <a class="button" href="https://www.youtube.com/@wisdomofourhistory?sub_confirmation=1">Subscribe</a>
+      </p>
+    </section>
+
+    <section id="uploader">
+      <h2>Wisdom Of Our History Uploader</h2>
+      <p><strong>What it is.</strong> Wisdom Of Our History Uploader is a small desktop app that the channel's owner
+        runs on their own computer to upload the channel's finished videos to YouTube. It is used only by the owner,
+        only for the Wisdom Of Our History channel, and is not offered to anyone else.</p>
+
+      <h3>What it does</h3>
+      <ul>
+        <li>Uploads each finished video and Short to the Wisdom Of Our History YouTube channel as a <strong>private
+          draft</strong>, with its title, description and tags.</li>
+        <li>Adds the video's English captions and its thumbnail.</li>
+        <li>Before sending anything, reads the name of the signed-in channel and refuses to upload unless it is
+          Wisdom Of Our History, so a video can never go to the wrong channel.</li>
+      </ul>
+      <p>The owner then reviews each draft in YouTube Studio and publishes it by hand. The app never publishes,
+        deletes or changes any other video, and it reads no viewer data.</p>
+
+      <h3>Why it asks for access to a Google account</h3>
+      <p>The app uses the YouTube Data API. When the owner first signs in with Google, it asks for two permissions:</p>
+      <ul>
+        <li><code>youtube.upload</code>: to upload the videos and set their thumbnails;</li>
+        <li><code>youtube.force-ssl</code>: to add the videos' captions, and to read the signed-in channel's name
+          before uploading.</li>
+      </ul>
+      <p>The sign-in is stored only on the owner's computer. No data from Google is sent to any server of ours, sold or
+        shared. Read the <a href="privacy.html">privacy policy</a> for the details.</p>
+    </section>
   </main>
+
   <footer>
-    <a href="privacy.html">Privacy</a>
+    <div class="wrap">
+      <a href="privacy.html">Privacy policy</a>
+      <a href="terms.html">Terms of service</a>
+      <a href="https://www.youtube.com/@wisdomofourhistory">YouTube channel</a>
+    </div>
   </footer>
 </body>
 </html>
